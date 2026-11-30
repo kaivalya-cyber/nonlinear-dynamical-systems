@@ -1,0 +1,16 @@
+PREPRINTS.ORG SUBMISSION — PLAIN TEXT (copy the block you need)
+
+TITLE
+Reward Shaping for Stability in Nonlinear Dynamical Systems: An Empirical Study of Lyapunov-Aligned Reward Functions
+
+AUTHOR
+Kaivalya Singh — Evergreen Valley High School, San Jose, CA, USA — singh.kaivalya@gmail.com
+
+ABSTRACT (plain text, Unicode math, 176 words)
+Reward function design is a critical but undertheorized aspect of reinforcement learning for continuous control. We present a systematic empirical study comparing four reward formulations — dense distance-based, energy-based (Lyapunov-aligned), sparse binary, and shaped curriculum — applied to stabilizing a triple inverted pendulum via Proximal Policy Optimization (PPO). We introduce the Lyapunov Satisfaction Rate (LSR) as a post-hoc metric quantifying the fraction of timesteps during which a learned policy satisfies the Lyapunov stability condition dV/dt < 0, where V(x) is the total mechanical energy of the system. Across five random seeds per condition (N = 25 total runs), we find that the energy-based reward achieves the lowest steady-state angle variance (2.88 × 10⁻⁴ rad²) and the highest LSR (0.515 ± 0.014), while sparse and shaped-sparse formulations exhibit 4× higher oscillation despite faster apparent convergence as measured by accumulated reward. These results provide empirical support for the hypothesis that reward functions aligned with classical Lyapunov stability criteria produce superior control policies in nonlinear dynamical systems, and suggest a principled methodology for reward engineering in control-theoretic RL applications.
+
+ABSTRACT (ASCII-only fallback, if the form mangles ±, ×, superscripts or em dashes)
+Reward function design is a critical but undertheorized aspect of reinforcement learning for continuous control. We present a systematic empirical study comparing four reward formulations - dense distance-based, energy-based (Lyapunov-aligned), sparse binary, and shaped curriculum - applied to stabilizing a triple inverted pendulum via Proximal Policy Optimization (PPO). We introduce the Lyapunov Satisfaction Rate (LSR) as a post-hoc metric quantifying the fraction of timesteps during which a learned policy satisfies the Lyapunov stability condition dV/dt < 0, where V(x) is the total mechanical energy of the system. Across five random seeds per condition (N = 25 total runs), we find that the energy-based reward achieves the lowest steady-state angle variance (2.88 x 10^-4 rad^2) and the highest LSR (0.515 +/- 0.014), while sparse and shaped-sparse formulations exhibit 4x higher oscillation despite faster apparent convergence as measured by accumulated reward. These results provide empirical support for the hypothesis that reward functions aligned with classical Lyapunov stability criteria produce superior control policies in nonlinear dynamical systems, and suggest a principled methodology for reward engineering in control-theoretic RL applications.
+
+KEYWORDS
+reinforcement learning, reward shaping, Lyapunov stability, nonlinear control, inverted pendulum, PPO
